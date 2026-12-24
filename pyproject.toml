@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "cyberguard-cli"
+version = "1.0.0"
+description = "Local defensive security auditor for authorized project directories on Kali Linux"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+[project.optional-dependencies]
+test = ["pytest>=7"]
+[project.scripts]
+cyberguard = "cyberguard.cli:main"
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["cyberguard*"]
